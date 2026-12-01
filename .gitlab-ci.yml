@@ -3,7 +3,7 @@ stages:
 
 publish:
   stage: publish
-  image: alpine:3.25
+  image: harbor.srs.rclabenv.com/mirror/images/node:24.22.1-alpine3.24
   tags:
     - ace
   variables:
