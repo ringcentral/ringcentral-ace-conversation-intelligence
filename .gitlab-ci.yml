@@ -1,0 +1,17 @@
+stages:
+  - publish
+
+publish:
+  stage: publish
+  image: alpine:3.25
+  variables:
+    GIT_DEPTH: "0"
+  before_script:
+    - apk add --no-cache git
+    - test -n "${GITHUB_TOKEN:-}" || { echo "GITHUB_TOKEN is required"; exit 1; }
+  script:
+    - git push "https://x-access-token:${GITHUB_TOKEN}@github.com/ringcentral/ringcentral-ace-conversation-intelligence.git" HEAD:refs/heads/main
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "push"'
+      when: on_success
+    - when: never
