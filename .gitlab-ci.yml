@@ -4,6 +4,8 @@ stages:
 publish:
   stage: publish
   image: alpine:3.25
+  tags:
+    - ace
   variables:
     GIT_DEPTH: "0"
   before_script:
