@@ -2,7 +2,7 @@
   "mcpServers": {
     "ringcentral-ace": {
       "type": "streamable-http",
-      "url": "https://mcp.ace.ringcentral.com/mcp"
+      "url": "https://ace.mcp.ringcentral.com/mcp"
     }
   },
   "claudeOAuth": {
