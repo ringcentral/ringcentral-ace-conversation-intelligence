@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Updated the ACE MCP endpoint used by Claude, ChatGPT, and Codex.
+
 ## 1.0.7 — 2026-11-04
 
 Initial public release of **RingCentral ACE - Conversation Intelligence** for Claude, ChatGPT, and Codex.

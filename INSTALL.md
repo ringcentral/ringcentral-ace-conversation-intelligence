@@ -12,7 +12,7 @@ Use this guide when a user asks an agent to install **RingCentral ACE - Conversa
 | Plugin ID | `ringcentral-ace` |
 | Plugin selector | `ringcentral-ace@ringcentral-ace-conversation-intelligence` |
 | Folder / Path / Sparse paths | Leave empty; the catalogs are at the repository root |
-| MCP service | `https://mcp.ace.ringcentral.com/mcp` |
+| MCP service | `https://ace.mcp.ringcentral.com/mcp` |
 | Authentication | RingCentral sign-in through the client's connection flow |
 
 The user needs a RingCentral account with [AI Conversation Expert](https://www.ringcentral.com/products/ai-conversation-expert), access to the interactions they want to analyze, and plugin access in their AI app. Use the Git marketplace for ongoing updates; a downloaded ZIP is a snapshot.
