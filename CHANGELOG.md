@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.0.9 — 2026-12-09
+
 - Updated the [RingCentral Privacy Notice](https://www.ringcentral.com/legal/last-update-august-10-2026/privacy-notice.html) link in plugin metadata and documentation.
 
 ## 1.0.8 — 2026-12-09
