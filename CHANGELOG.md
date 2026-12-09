@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.0.8 — 2026-12-09
+
 - Updated the ACE MCP endpoint used by Claude, ChatGPT, and Codex.
 
 ## 1.0.7 — 2026-11-04
