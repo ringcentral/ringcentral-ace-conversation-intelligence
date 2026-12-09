@@ -186,9 +186,7 @@ def check(root, tag=None, submission=False):
             require(isinstance(iface[field], str) and iface[field].startswith("./assets/"), f"{field} must be contained in ./assets/")
             read(root, "plugins/openai/" + iface[field])
     common = {k: manifest[k] for k in ("name", "version", "description", "author", "homepage", "repository", "license", "keywords")}
-    # Claude's Git sync importer strips directory-only listing fields.
-    # Keep them in OpenAI metadata; the Claude Git package uses homepage and README links.
-    claude = dict(common, displayName=iface["displayName"], mcpServers="./.mcp.json")
+    claude = dict(common, displayName=iface["displayName"], privacyPolicyUrl=iface["privacyPolicyURL"], mcpServers="./.mcp.json")
     compat = dict(common, displayName=iface["displayName"], skills="./skills/", mcpServers="./.mcp.json", interface=iface)
     require(load(root, "plugins/claude/.claude-plugin/plugin.json") == claude, "Claude manifest differs from the shared package metadata")
     require(compatibility == compat, "Codex compatibility manifest differs from the portable manifest")

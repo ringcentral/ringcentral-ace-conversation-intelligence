@@ -113,7 +113,7 @@ For account access, contact your company admin. For plugin setup or integration 
 
 ## Privacy
 
-Connect your RingCentral account to work with the interactions available to you. Learn how RingCentral handles data in its [privacy notice](https://www.ringcentral.com/privacy).
+Connect your RingCentral account to work with the interactions available to you. Learn how RingCentral handles data in its [privacy notice](https://www.ringcentral.com/legal/last-update-august-10-2026/privacy-notice.html).
 
 ## For developers and maintainers
 
