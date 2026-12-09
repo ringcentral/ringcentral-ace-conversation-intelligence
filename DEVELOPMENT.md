@@ -53,7 +53,7 @@ The hook validates staged files without editing or staging them. Existing hook c
 
 Portable MCP configuration follows the [official Agent Plugins 1.0.0 schema](https://agent-plugins.org/schemas/1.0.0/mcp.schema.json): the ACE server uses `type: "streamable-http"` and its HTTPS `url`. Validate the complete file without stripping unknown fields. Per-server `extensions.com.openai.auth` is described by current OpenAI packaging guidance, but is excluded by that schema and rejected by Codex 0.165.0. OAuth remains discovery-driven through the service's challenge and authorization metadata, including dynamic client registration and PKCE. Keep legacy callback settings in `.mcp.json`. Verify connector discovery with the actual target client as well as package checks.
 
-The Claude Git-distributed manifest intentionally omits `documentationUrl`, `icon`, `privacyPolicyUrl`, `supportUrl`, and `termsOfServiceUrl`. Claude's Desktop/web marketplace sync importer strips those fields and reports warnings. Keep `homepage` in the manifest and product, support, privacy, and terms links in the README. The package validator rejects reintroducing these fields into this Git-distribution profile.
+The Claude manifest includes `privacyPolicyUrl` from the shared package metadata. Claude's Desktop/web marketplace sync importer can strip directory listing fields and report warnings. Keep `homepage` in the manifest and product, support, privacy, and terms links in the README.
 
 These are valid fields for [Anthropic directory submissions](https://code.claude.com/docs/en/plugins/manifest-reference#directory-listing-fields); prepare them separately if submitting to that directory. A directory advisory from the local Claude validator is distinct from a Git sync warning.
 

@@ -36,7 +36,7 @@
     ],
     "websiteURL": "https://www.ringcentral.com/products/ai-conversation-expert",
     "supportURL": "https://developers.ringcentral.com/support/create-case",
-    "privacyPolicyURL": "https://www.ringcentral.com/privacy",
+    "privacyPolicyURL": "https://www.ringcentral.com/legal/last-update-august-10-2026/privacy-notice.html",
     "termsOfServiceURL": "https://www.ringcentral.com/legal",
     "defaultPrompt": [
       "Find an agent's recent recorded calls and extract the key questions asked and next steps.",
