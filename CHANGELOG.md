@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.0.10 — 2026-12-15
+
 - Updated bundled guidance and listing copy to focus on team performance trends and coaching opportunities.
 
 ## 1.0.9 — 2026-12-09
