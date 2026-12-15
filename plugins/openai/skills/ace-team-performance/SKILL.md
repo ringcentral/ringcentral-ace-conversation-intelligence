@@ -1,13 +1,13 @@
 ---
 name: ace-team-performance
-description: Find who needs coaching—and what to coach them on. Compare and rank agents or teams, and build coaching reviews using QA scores, AI scores, talk behavior, customer interactions, and development plans. Use for performance comparisons, coaching evidence, benchmarks, and improvement opportunities.
+description: Analyze team-level performance trends, identify coaching opportunities, and provide insights backed by real customer conversations. Uses QA scores, AI scores, talk behavior, customer interactions, and development plans. Use for team performance trends, coaching evidence, benchmarks, and improvement opportunities.
 metadata:
-  short-description: Find who needs coaching—and what to coach them on
+  short-description: Team performance trends and coaching opportunities
 ---
 
 # ACE Team Performance & Coaching
 
-Three jobs on the same data: **compare** two agents or teams, **rank** a group, or build a
+Three jobs on the same data: **compare** two teams, **rank** groups of teams, or build a
 **coaching review** for one agent.
 
 The server's tool descriptions are authoritative for schema, resolution, and date policy. This
@@ -160,11 +160,10 @@ a coaching report id or substitute a team id for `teamCoachingId`.
 **Permission-gated.** On a denial, follow the output contract's permission rule: report
 insufficient permissions and stop — never tool-hop to the same data.
 
-### Compare two agents or two teams
+### Compare two teams
 
-See `references/shape-comparison.md`. For agents, split A vs B in one query with `groupBy: hostId`
-plus a `where` restricting to the two resolved ids. For teams, run one query per member set with
-identical dates, metric, and non-team filters, changing only each team’s member scope.
+See `references/shape-comparison.md`. Run one query per member set with identical
+dates, metric, and non-team filters, changing only each team’s member scope.
 
 The output contract already requires the denominator, evidence calls, and a deliberate presentation
 choice — those apply here and are not repeated. **Comparison adds three:**
@@ -180,11 +179,12 @@ choice — those apply here and are not repeated. **Comparison adds three:**
    `docCount` by interaction count does not establish coverage. Use complete distinct scored
    interactions or verified distinct-count semantics; otherwise label coverage unknown.
 
-### Rank a group
+### Rank teams or other groups
 
-See `references/shape-ranking.md`. Ranking by `count` is direct. Ranking by average score or
-a speaker metric requires over-fetching (~3× N) and sorting client-side, because buckets truncate
-by document count, not by your metric. Over-fetching does not prove a global ranking; disclose
+See `references/shape-ranking.md`. Rank teams, queues, categories and other groups, not named
+individual agents. Ranking by `count` is direct. Ranking by average score or a speaker metric
+requires over-fetching (~3× N) and sorting client-side, because buckets truncate by document
+count, not by your metric. Over-fetching does not prove a global ranking; disclose
 the fetched cohort and truncation. Bottom-N needs a stated volume floor.
 
 Every bucket must contain the requested numeric metric before it can be ranked. If patience
@@ -193,7 +193,7 @@ cannot substitute for them. Keep missing metrics distinct from zero. Compare the
 and cohort/coverage rules throughout; use a bounded alternative only if it establishes those
 same semantics, with its limitations disclosed.
 
-Ranking agents by how often they hold the overall lowest score is **not supported** — grouping by
+How often an agent holds the overall lowest score is **not supported** — grouping by
 `hostId` with a `minimum` metric returns each agent's own minimum. Say so rather than substituting it.
 
 ## Reporting
@@ -230,8 +230,8 @@ is correct or merely plausible live in these files, and the workflow above does 
 | Pre-answer output contract (required every answer) | `references/ace-output-contract.md` |
 | Metric formulas, coverage hazard, denominators | `references/ace-formulas.md` |
 | Valid fields per view | `references/ace-field-map.md` |
-| Agent vs agent, team vs team | `references/shape-comparison.md` |
-| Top or bottom N | `references/shape-ranking.md` |
+| Team vs team | `references/shape-comparison.md` |
+| Top or bottom N of teams, queues or categories | `references/shape-ranking.md` |
 | Score movement over time | `references/shape-trend.md` |
 | Score distributions | `references/shape-breakdown.md` |
 | Charts | `references/ace-charting.md` |

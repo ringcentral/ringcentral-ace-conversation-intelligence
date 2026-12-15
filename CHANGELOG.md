@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Updated bundled guidance and listing copy to focus on team performance trends and coaching opportunities.
+
 ## 1.0.9 — 2026-12-09
 
 - Updated the [RingCentral Privacy Notice](https://www.ringcentral.com/legal/last-update-august-10-2026/privacy-notice.html) link in plugin metadata and documentation.

@@ -1,6 +1,7 @@
 # Shape: ranking
 
 Top or bottom N of something, by some metric.
+Do not rank named individual agents.
 
 ## The trap
 
@@ -9,7 +10,7 @@ metric returns the ten *busiest* buckets, then averages those — not the ten hi
 
 ## Procedure
 
-1. **Resolve named people, teams, trackers or categories** and build the scope filter.
+1. **Resolve named teams, trackers or categories** and build the scope filter.
    Queue/disposition names are not resolver types: discover exact bucket values instead.
 2. **Pick the view that carries the metric** — `interaction` for volume/duration, `scorecard` for QA,
    `csat` for satisfaction, `callTrackers` for hit frequency, `powerskill` for talk behavior,
@@ -17,7 +18,7 @@ metric returns the ten *busiest* buckets, then averages those — not the ten hi
 3. **Choose the group-by dimension.** It must be groupable on the selected view. Prefer
    native views: `trackerId` on `callTrackers`, `callTypeName` on `callCategories`, and
    `callQueueName`/`callDispositions` on `interaction`. Other views may advertise child
-   groupings; verify their policy and grain. For agents, prefer `hostId` and resolve labels.
+   groupings; verify their policy and grain.
 4. **Top-N by count** — request N and verify the returned count ordering. A truncated top-N
    result cannot answer bottom-N, which needs complete candidate coverage.
 5. **Ranking by any other metric** — over-fetch `limit` to about 3× N (more when N is small), read
@@ -34,7 +35,7 @@ metric returns the ten *busiest* buckets, then averages those — not the ten hi
 
 Same procedure sorted ascending, plus a **volume floor**: exclude buckets below a stated minimum
 verified observation count (5 is a reasonable disclosed default), or the list becomes "entities with almost no data" rather
-than "weakest performers". Always state the floor.
+than "weakest entities". Always state the floor.
 
 ## Ranking by improvement or change
 
@@ -44,7 +45,7 @@ at most 29 elapsed days. Handle missing metrics and zero baselines explicitly.
 
 ## Not supported
 
-Ranking agents by how often they hold the overall lowest score. Grouping by `hostId` with a
+How often an agent holds the overall lowest score. Grouping by `hostId` with a
 `minimum` metric returns each agent's own minimum, which is a different question. Say so rather
 than substituting the aggregate that happens to run.
 
@@ -54,5 +55,5 @@ Rank, entity name, metric value with units, verified sample count, and gap versu
 median. Show a share or concentration only for an additive count/total with a valid denominator;
 a mean score is not a share of total. Then
 concentration (how much the top N holds), outliers and caveats (small samples, ties, the volume
-floor, the over-fetch cut), and what the leaders do differently — only where a queried metric
+floor, the over-fetch cut), and what the leading groups do differently — only where a queried metric
 supports it.

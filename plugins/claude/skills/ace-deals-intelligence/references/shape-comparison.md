@@ -1,12 +1,12 @@
 # Shape: comparison
 
-Two named things, side by side, over one period. Agents, teams, categories, queues, trackers,
+Two named things, side by side, over one period. Teams, categories, queues, trackers,
 products, or two periods of the same thing.
 
 ## Procedure
 
 1. **Resolve both sides first**, with a separate `resolve_entities` query for each named
-   person or concept. One combined phrase does not batch independent names. Attempt both
+   team or concept. One combined phrase does not batch independent names. Attempt both
    sides before declaring either unavailable; clarify consequential candidate ambiguity.
 2. **Split A vs B in one query** where the dimension is groupable: `groupBy` on the dimension,
    plus a `where` filter restricting it to the two resolved ids (`oneOf`). One query, two

@@ -247,7 +247,7 @@ Parent-owned interaction buckets may aggregate child numeric values; child-owned
 buckets allow only `count` / `uniqueCount`. Numeric start/end offsets are not numeric metrics.
 
 Grouping by `hostId` with a `minimum` metric returns each agent's own minimum — it does **not**
-rank agents by how often they hold the overall lowest score. That question is not supported.
+show how often an agent holds the overall lowest score. That question is not supported.
 
 ## Entity types for resolve_entities
 

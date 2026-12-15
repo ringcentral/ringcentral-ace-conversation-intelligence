@@ -1,7 +1,7 @@
 {
   "name": "ringcentral-ace",
   "version": "1.0.9",
-  "description": "ACE provides complete visibility into customer calls, meetings, and digital interactions. Managers can compare agent performance and turn quality metrics into targeted, evidence-based coaching backed by real interaction data. Executives gain clear foresight into key trends, competitor activity, churn risks, and customer satisfaction across all conversations.",
+  "description": "ACE provides complete visibility into customer calls, meetings, and digital interactions. Managers can compare agent performance and team trends, turning quality metrics into targeted, evidence-based coaching backed by real interaction data. Executives gain clear foresight into key trends, competitor activity, churn risks, and customer satisfaction across all conversations.",
   "author": {
     "name": "RingCentral Inc.",
     "url": "https://www.ringcentral.com/products/ai-conversation-expert"
@@ -25,14 +25,14 @@
   "interface": {
     "displayName": "RingCentral ACE - Conversation Intelligence",
     "shortDescription": "Insights from conversations",
-    "longDescription": "ACE provides complete visibility into customer calls, meetings, and digital interactions. Managers can compare agent performance and turn quality metrics into targeted, evidence-based coaching backed by real interaction data. Executives gain clear foresight into key trends, competitor activity, churn risks, and customer satisfaction across all conversations.",
+    "longDescription": "ACE provides complete visibility into customer calls, meetings, and digital interactions. Managers can compare agent performance and team trends, turning quality metrics into targeted, evidence-based coaching backed by real interaction data. Executives gain clear foresight into key trends, competitor activity, churn risks, and customer satisfaction across all conversations.",
     "developerName": "RingCentral Inc.",
     "category": "Data & Analytics",
     "capabilities": [
       "Search past interactions",
       "Review conversation summaries",
       "Analyze customer insights",
-      "Compare team performance"
+      "Compare and analyze team performance trends"
     ],
     "websiteURL": "https://www.ringcentral.com/products/ai-conversation-expert",
     "supportURL": "https://developers.ringcentral.com/support/create-case",

@@ -38,7 +38,7 @@ from response metadata or the current published tool/view contract, favoring exp
 per-response units when supplied. If neither establishes them, state that they are unknown
 and avoid normalization. Never infer a scale from numeric magnitude or assume a universal
 scale. Numeric fields: `scorecardScore`, `scorecardQuestionScore`. Group by `scorecardQuestionType` to see which
-survey question drives the score, or `hostId` for per-agent satisfaction.
+survey question drives the score, or filter `hostId oneOf memberIds` for a resolved team's satisfaction.
 
 > `csat` is customer answered; `scorecard` is internal QA review. Never merge them or substitute
 > one for the other — they answer different questions.
@@ -175,7 +175,7 @@ is correct or merely plausible live in these files, and the workflow above does 
 | Valid fields per view and theme | `references/ace-field-map.md` |
 | Period-over-period, or team vs team | `references/shape-comparison.md` |
 | CSAT over time | `references/shape-trend.md` |
-| Worst queues, categories, or agents | `references/shape-ranking.md` |
+| Worst queues or categories | `references/shape-ranking.md` |
 | Score and sentiment distributions | `references/shape-breakdown.md` |
 | Charts | `references/ace-charting.md` |
 | Citing calls as links | `references/link-building.md` |

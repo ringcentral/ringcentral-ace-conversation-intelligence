@@ -37,7 +37,7 @@ a user-chosen interval; ask if it is absent.
 
 | Family                         | Answers                                                                                                                                         | Skill                                |
 | :----------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------- |
-| Team performance & coaching    | Compare agents or teams, rank them, build a coaching review from QA scores and talk behavior                                                   | `ace-team-performance`               |
+| Team performance & coaching    | Analyze team-level performance trends, identify coaching opportunities, and build coaching reviews from QA scores and talk behavior            | `ace-team-performance`               |
 | Deals intelligence             | Competitor mentions, churn risk, promotion response, stalled customer activity, scheduling outcomes                                             | `ace-deals-intelligence`             |
 | Conversation briefs & insights | Executive, manager, or VoC briefs; pre- and post-call prep; call recaps; finding the specific calls behind a claim                              | `ace-conversation-briefs`            |
 | Voice of customer              | Satisfaction level and drivers, CSAT movement, first-contact resolution, customer pain points                                                   | `ace-voice-of-customer`              |

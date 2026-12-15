@@ -10,7 +10,7 @@ Turn customer conversations into business insights:
 
 - **Conversation briefs:** Find past interactions, prepare for customer calls, and build briefs with key takeaways and next steps.
 - **Business insights:** Track call activity, recurring topics, and follow-up completion to spot operational trends.
-- **Team performance and coaching:** Compare agents and teams, identify coaching opportunities, and build recommendations backed by real conversations.
+- **Team performance and coaching:** Analyze team-level performance trends, identify coaching opportunities, and provide insights backed by real customer conversations.
 - **Voice of customer:** Understand customer sentiment, satisfaction trends, recurring concerns, and issue resolution.
 - **Competitive and retention insights:** Identify competitor mentions, customer churn risks, and responses to offers.
 - **Getting started:** Discover the data and insights available to you and find useful questions to ask.
