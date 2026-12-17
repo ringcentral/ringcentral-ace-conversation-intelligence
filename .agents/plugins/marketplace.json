@@ -11,7 +11,7 @@
         "source": "local",
         "path": "./plugins/openai"
       },
-      "description": "ACE provides complete visibility into customer calls, meetings, and digital interactions. Managers can compare agent performance and team trends, turning quality metrics into targeted, evidence-based coaching backed by real interaction data. Executives gain clear foresight into key trends, competitor activity, churn risks, and customer satisfaction across all conversations.",
+      "description": "ACE provides complete visibility into customer calls, meetings, and digital interactions. Managers can analyze team-level performance trends and identify coaching opportunities with insights backed by real customer conversations. Executives gain clear foresight into key trends, competitor activity, churn risks, and customer satisfaction across all conversations.",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"
